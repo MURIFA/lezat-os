@@ -13,6 +13,9 @@ version = "0.1.0"
 [[package]]
 name = "desktop-shell"
 version = "0.1.0"
+dependencies = [
+ "core-sys",
+]
 
 [[package]]
 name = "jarvis-brain"
