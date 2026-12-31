@@ -6,3 +6,4 @@ license.workspace = true
 
 [dependencies]
 core-sys = { path = "../core-sys" }
+ascii-render = { path = "../ascii-render" }

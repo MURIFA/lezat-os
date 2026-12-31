@@ -14,6 +14,7 @@ version = "0.1.0"
 name = "desktop-shell"
 version = "0.1.0"
 dependencies = [
+ "ascii-render",
  "core-sys",
 ]
 
